@@ -566,6 +566,12 @@
       "lang": "en",
       "title": "Can You Name 10 cities From Missing Letters?",
       "recap": "quiz: cities (Boston, Sydney, Toronto, Dubai, Chennai, Vienna, Houston, Bangkok, Miami, Delhi)"
+    },
+    {
+      "n": 96,
+      "lang": "en",
+      "title": "Can You Find the Odd One Out in 5 Seconds?",
+      "recap": "oddone video"
     }
   ]
 }
