@@ -656,6 +656,12 @@
       "lang": "en",
       "title": "Can You Name 10 cities From Missing Letters?",
       "recap": "quiz: cities (Paris, Singapore, Bangkok, Athens, Beijing, Moscow, Nairobi, Geneva, Mumbai, Cairo)"
+    },
+    {
+      "n": 111,
+      "lang": "en",
+      "title": "Can You Find the Odd One Out in 5 Seconds?",
+      "recap": "oddone video"
     }
   ]
 }
