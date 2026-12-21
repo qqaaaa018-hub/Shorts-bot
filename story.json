@@ -692,6 +692,12 @@
       "lang": "en",
       "title": "Can You Name 10 fruits From Missing Letters?",
       "recap": "quiz: fruits (Apricot, Lychee, Guava, Plum, Raspberry, Cranberry, Pineapple, Peach, Avocado, Orange)"
+    },
+    {
+      "n": 117,
+      "lang": "en",
+      "title": "Can You Find the Odd One Out in 5 Seconds?",
+      "recap": "oddone video"
     }
   ]
 }
